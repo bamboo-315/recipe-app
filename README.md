@@ -25,3 +25,14 @@ https://bamboo-315.github.io/recipe-app/
 GitHub
 
 https://github.com/bamboo-315/recipe-app
+
+## スクリーンショット
+
+### 材料入力画面
+![材料入力画面](screenshots/input-screen.png)
+
+### 料理選択画面
+![料理選択画面](screenshots/recipe-list.png)
+
+### レシピ詳細画面
+![レシピ詳細画面](screenshots/recipe-detail.png)
